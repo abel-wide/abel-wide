@@ -13,7 +13,7 @@
 
 ## 👋 About Me
 
-I'm **Abel Yesfa**, a Full-Stack Developer focused on building clean, scalable, and maintainable web applications.
+I'm **Abel Yesfa**, a Full-Stack Developer focused on building clean, scalable, maintainable web applications and mobile application developer.
 
 - 💻 Full-Stack development with **React, Node.js, Express, NestJS, NextJS, MongoDB, MySQL, and PostgreSQL**
 - 🧠 Strong interest in **TypeScript** and modern JavaScript tooling
