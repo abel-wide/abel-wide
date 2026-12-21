@@ -15,7 +15,7 @@
 
 I'm **Abel Yesfa**, a Full-Stack Developer focused on building clean, scalable, and maintainable web applications.
 
-- 💻 Full-Stack development with **React, Node.js, Express, MongoDB, MySQL, and PostgreSQL**
+- 💻 Full-Stack development with **React, Node.js, Express, NestJS, NextJS, MongoDB, MySQL, and PostgreSQL**
 - 🧠 Strong interest in **TypeScript** and modern JavaScript tooling
 - 🛠️ Comfortable with **Git, GitHub, HTML, and CSS**
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/abel-yesfa-0314bata/)
